@@ -1,0 +1,2 @@
+<!doctype html><html><head><meta charset="utf-8"><title>EquipGuardPro</title><link rel="stylesheet" href="/assets/style.css"></head><body>
+<header><h1>EquipGuardPro</h1><nav><a href="/public/dashboard.php">Dashboard</a> | <a href="/public/assets.php">Assets</a> | <a href="/public/users.php">Users</a> | <a href="/public/reports.php">Reports</a> | <a href="/public/logout.php">Logout</a></nav></header><hr>

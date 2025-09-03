@@ -1,0 +1,1 @@
+QR code images are stored here. The system will generate PNGs named by asset tag (e.g. TAG123.png).
